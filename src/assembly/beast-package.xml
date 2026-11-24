@@ -40,5 +40,12 @@
             <directory>${project.basedir}/src/main/resources/multitypespike/fxtemplates</directory>
             <outputDirectory>/fxtemplates</outputDirectory>
         </fileSet>
+        <fileSet>
+            <directory>${project.basedir}/examples</directory>
+            <outputDirectory>/examples</outputDirectory>
+            <includes>
+                <include>*.xml</include>
+            </includes>
+        </fileSet>
     </fileSets>
 </assembly>
