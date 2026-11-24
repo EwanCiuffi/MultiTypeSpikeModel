@@ -130,7 +130,7 @@ If you use this package, please cite:
 
 - **Multi-Type Spike Model**
   Ciuffi, E., Bickel, B., Vaughan, T. G., & Stadler, T. (in preparation).
-  *Bayesian inference framework for trait-dependent punctuated evolution
+  *A Bayesian inference framework for trait-dependent punctuated evolution
   reveals geographic variation in Indo-European lexical change.*
 
 - **Gamma Spike Model**
