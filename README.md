@@ -129,7 +129,10 @@ from the BDMM-Prime macroevolution tutorial. The comments in each XML explain th
 If you use this package, please cite:
 
 - **Multi-Type Spike Model**
-  Manuscript under review
+  Ciuffi, E., Bickel, B., Vaughan, T. G., & Stadler, T. (2026).
+  *A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change.*
+  bioRxiv (preprint, under review).
+  https://doi.org/10.64898/2026.12.16.774356
 
 - **Gamma Spike Model**
   Douglas, J., Bouckaert, R., Harris, S. C., Carter, C. W., & Wills, P. R. (2025).
